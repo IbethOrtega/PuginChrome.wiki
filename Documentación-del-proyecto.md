@@ -1,18 +1,22 @@
 Introducción al Proyecto de Blockly: Aplicación para Guardar, Editar y Crear Programas
 
-El proyecto que presentamos es una aplicación basada en Blockly, la plataforma de programación visual desarrollada por Google. Nuestra aplicación está diseñada para proporcionar a los usuarios una experiencia intuitiva y flexible al crear, editar y guardar programas utilizando bloques de código.
+En este proyecto, se presenta el desarrollo de un IDE (Entorno de Desarrollo Integrado) basado en Blockly, diseñado específicamente para funcionar sin conexión a internet. Este IDE ofrecerá a los programadores una experiencia de programación visual intuitiva y flexible, permitiéndoles crear, guardar, editar y abrir proyectos de manera eficiente y conveniente.
 
-La programación visual se ha vuelto cada vez más popular debido a su capacidad para facilitar el aprendizaje de la programación y permitir a los usuarios expresar sus ideas de manera creativa sin la necesidad de escribir líneas de código tradicionales. En este contexto, nuestra aplicación aprovecha la potencia de Blockly para ofrecer una interfaz gráfica atractiva y amigable para crear programas.
+El objetivo principal de este IDE es proporcionar una herramienta poderosa y accesible que permita a los usuarios desarrollar programas sin necesidad de una conexión constante a internet. Esto es especialmente beneficioso en situaciones donde la conectividad puede ser limitada o inestable, como entornos educativos, entornos rurales o áreas con infraestructura de red deficiente.
 
-El objetivo principal de nuestra aplicación es permitir a los usuarios construir programas personalizados de manera eficiente y efectiva. Proporcionamos una amplia gama de bloques predefinidos que representan comandos y funciones comunes en varios lenguajes de programación. Estos bloques se pueden arrastrar y soltar en el área de trabajo, donde los usuarios pueden conectarlos y organizarlos para crear la lógica de su programa.
+Características clave:
 
-Una característica clave de nuestra aplicación es la capacidad de guardar, editar y crear nuevos programas. Los usuarios pueden guardar sus proyectos en un formato compatible, lo que les permite retomar su trabajo en cualquier momento y desde cualquier dispositivo. Además, la aplicación permite la edición fluida de programas existentes, lo que facilita la modificación y mejora de la lógica del código a medida que se desarrolla.
+1. Programación visual con Blockly: El IDE utilizará la plataforma Blockly como base para la programación visual. Los usuarios podrán arrastrar y soltar bloques de código predefinidos para construir sus programas de manera intuitiva, sin necesidad de escribir código manualmente.
 
-Además de las funciones básicas de creación y edición de programas, nuestra aplicación ofrece una interfaz intuitiva para administrar proyectos y organizar el trabajo del usuario. Los programas se pueden organizar en carpetas, etiquetar con metadatos y compartir con otros colaboradores si se desea una colaboración conjunta en el desarrollo.
+2. Funcionamiento sin conexión: Una de las características más destacadas de este IDE es su capacidad para funcionar sin conexión a internet. Esto permite a los usuarios desarrollar y editar sus programas en cualquier momento y en cualquier lugar, sin preocuparse por la disponibilidad de una conexión a la web.
 
-Nuestra aplicación también es altamente personalizable y se adapta a diferentes contextos de programación. Los usuarios pueden crear sus propios bloques personalizados, ajustar la apariencia de la interfaz y extender la funcionalidad mediante la integración de complementos y extensiones de Blockly.
+3. Gestión de proyectos: El IDE permitirá a los programadores crear, guardar, editar y abrir proyectos de manera sencilla. Los proyectos se almacenarán localmente en el dispositivo del usuario, lo que garantiza la seguridad y privacidad de los datos. Además, se proporcionarán opciones para organizar y gestionar eficientemente los proyectos existentes.
 
-En resumen, nuestra aplicación basada en Blockly ofrece una solución completa y versátil para la creación, edición y guardado de programas visuales. Con una interfaz intuitiva, personalizable y orientada a la eficiencia, estamos comprometidos en brindar una experiencia agradable y productiva para los usuarios, permitiéndoles explorar la programación y desarrollar su creatividad sin restricciones.
+4. Personalización y extensibilidad: Se ofrecerá la capacidad de personalizar el IDE según las necesidades individuales de los programadores. Los usuarios podrán definir bloques personalizados, crear categorías específicas, ajustar la apariencia y configurar preferencias, lo que permitirá adaptar el entorno de programación a su estilo y flujo de trabajo.
+
+5. Interfaz intuitiva y amigable: El IDE contará con una interfaz de usuario intuitiva y amigable, diseñada para facilitar la interacción y la navegación fluida. Se prestará especial atención a la usabilidad, con el objetivo de que tanto principiantes como usuarios experimentados puedan utilizar el IDE de manera eficiente y sin dificultades.
+
+En resumen, este proyecto tiene como objetivo brindar a los programadores un IDE sin conexión basado en Blockly, que les permita desarrollar programas visualmente, guardar, editar y abrir proyectos localmente. Al ofrecer una solución accesible y flexible, esperamos fomentar la creatividad y el aprendizaje de la programación en entornos donde la conectividad a internet puede ser limitada o inestable.
 
 
 La arquitectura de Blockly se refiere a la estructura y diseño subyacente de la plataforma de programación visual Blockly desarrollada por Google. Aunque no puedo editar directamente la Wiki, puedo proporcionarte una descripción general de la arquitectura de Blockly para que puedas utilizarla como base para tu documentación. Aquí está:
