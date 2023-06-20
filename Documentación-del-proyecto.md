@@ -63,5 +63,3 @@ Blockly proporciona capacidades para almacenar y cargar proyectos, lo que permit
 
 ### 12. Integración con otras plataformas y herramientas
 Blockly se puede integrar con otras plataformas y herramientas de programación. Por ejemplo, se utiliza ampliamente en proyectos como Scratch, App Inventor y Thunkable para proporcionar una interfaz visual de programación. Además, Blockly se puede integrar en sitios web, aplicaciones móviles y entornos de desarrollo integrados (IDE) para ampliar su funcionalidad y permitir la creación de programas visuales.
-
-Estos son algunos aspectos adicionales de la arquitectura de Blockly. La plataforma es altamente modular y personalizable, lo que permite su adaptación a diferentes necesidades y contextos de programación. Si deseas obtener detalles más específicos sobre alguna área en particular, no dudes en preguntar.
