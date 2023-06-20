@@ -1,3 +1,20 @@
+Introducción al Proyecto de Blockly: Aplicación para Guardar, Editar y Crear Programas
+
+El proyecto que presentamos es una aplicación basada en Blockly, la plataforma de programación visual desarrollada por Google. Nuestra aplicación está diseñada para proporcionar a los usuarios una experiencia intuitiva y flexible al crear, editar y guardar programas utilizando bloques de código.
+
+La programación visual se ha vuelto cada vez más popular debido a su capacidad para facilitar el aprendizaje de la programación y permitir a los usuarios expresar sus ideas de manera creativa sin la necesidad de escribir líneas de código tradicionales. En este contexto, nuestra aplicación aprovecha la potencia de Blockly para ofrecer una interfaz gráfica atractiva y amigable para crear programas.
+
+El objetivo principal de nuestra aplicación es permitir a los usuarios construir programas personalizados de manera eficiente y efectiva. Proporcionamos una amplia gama de bloques predefinidos que representan comandos y funciones comunes en varios lenguajes de programación. Estos bloques se pueden arrastrar y soltar en el área de trabajo, donde los usuarios pueden conectarlos y organizarlos para crear la lógica de su programa.
+
+Una característica clave de nuestra aplicación es la capacidad de guardar, editar y crear nuevos programas. Los usuarios pueden guardar sus proyectos en un formato compatible, lo que les permite retomar su trabajo en cualquier momento y desde cualquier dispositivo. Además, la aplicación permite la edición fluida de programas existentes, lo que facilita la modificación y mejora de la lógica del código a medida que se desarrolla.
+
+Además de las funciones básicas de creación y edición de programas, nuestra aplicación ofrece una interfaz intuitiva para administrar proyectos y organizar el trabajo del usuario. Los programas se pueden organizar en carpetas, etiquetar con metadatos y compartir con otros colaboradores si se desea una colaboración conjunta en el desarrollo.
+
+Nuestra aplicación también es altamente personalizable y se adapta a diferentes contextos de programación. Los usuarios pueden crear sus propios bloques personalizados, ajustar la apariencia de la interfaz y extender la funcionalidad mediante la integración de complementos y extensiones de Blockly.
+
+En resumen, nuestra aplicación basada en Blockly ofrece una solución completa y versátil para la creación, edición y guardado de programas visuales. Con una interfaz intuitiva, personalizable y orientada a la eficiencia, estamos comprometidos en brindar una experiencia agradable y productiva para los usuarios, permitiéndoles explorar la programación y desarrollar su creatividad sin restricciones.
+
+
 La arquitectura de Blockly se refiere a la estructura y diseño subyacente de la plataforma de programación visual Blockly desarrollada por Google. Aunque no puedo editar directamente la Wiki, puedo proporcionarte una descripción general de la arquitectura de Blockly para que puedas utilizarla como base para tu documentación. Aquí está:
 
 ## Arquitectura de Blockly
